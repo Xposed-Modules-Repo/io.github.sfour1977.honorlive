@@ -1,7 +1,8 @@
 [
   "com.android.systemui",
-  "com.hihonor.wallpapereditor",
+  "com.hihonor.soundrecorder",
   "com.hihonor.deskclock",
-  "com.autonavi.minimap",
-  "com.baidu.BaiduMap"
+  "com.hihonor.wallpapereditor",
+  "com.baidu.BaiduMap",
+  "com.autonavi.minimap"
 ]
