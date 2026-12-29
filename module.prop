@@ -1,5 +1,5 @@
 name=荣耀锁屏实况窗
 summary=荣耀 MagicOS 锁屏实况窗：锁屏胶囊与可展开卡片、媒体音律流光、高德 / 百度内嵌导航、Rust 核心。
 description=在荣耀 MagicOS 锁屏岛胶囊基础上提供完整锁屏实况胶囊与可展开卡片：音乐（封面主色音律流光）、导航、录音、手电筒 SOS、热点、免打扰、秒表时钟、通知聚合；支持高德 / 百度地图内嵌锁屏导航、原生媒体页记忆、应用内 GitHub 更新下载与 Rust 核心加速。
-version=1.7.2-rust
-versionCode=180
+version=1.7.3-rust
+versionCode=244
